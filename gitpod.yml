@@ -1,7 +1,12 @@
 tasks:
   - name: aws-cli
     env:
-      AWS_CLI_AUTO_PROMPT=on-partial
+      AWS_CLI_AUTO_PROMPT: on-partial
+      THEIA_WORKSPACE_ROOT: /workspaces/AWS-SA-Associate
+      AWS_ACCESS_KEY_ID: AKIAQCNIWUUSH7LECPNF
+      AWS_SECRET_ACCESS_KEY: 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
+      AWS_DEFAULT_REGION: ap-south-1
+
     before:
       cd /workspaces
       curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
