@@ -11,12 +11,23 @@
         "context": ".",
         "dockerfile": "Dockerfile"
     },
-	"customizations": {
-  		"codespaces": {
-   		 "openFiles": [
-     		 "gitpod.yml"
-    ]
-  }
+"customizations": {
+    "codespaces": {
+     "openFiles": [
+       "gitpod.yml"
+  ]
+},
+    "vscode": {
+      "settings": {
+          "terminal.integrated.env.linux": {
+        	"AWS_CLI_AUTO_PROMPT": "on-partial",
+            "THEIA_WORKSPACE_ROOT": "/workspaces/AWS-SA-Associate",
+            "AWS_ACCESS_KEY_ID": "AKIAQCNIWUUSH7LECPNF",
+            "AWS_SECRET_ACCESS_KEY": "QFr5QK8JAC+erAd5Tsit7INLm7J1yXHXV7TD4BMh",
+            "AWS_DEFAULT_REGION": "ap-south-1"
+          }
+      }
+    }
 }
 	// Features add additional features to your environment. See https://containers.dev/features
 	// Beware: features are not supported on all platforms and may have unintended side-effects.
