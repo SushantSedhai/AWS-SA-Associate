@@ -14,4 +14,6 @@ tasks:
       export AWS_SECRET_ACCESS_KEY=QFr5QK8JAC+erAd5Tsit7INLm7J1yXHXV7TD4BMh
       export AWS_DEFAULT_REGION=ap-south-1
       cd $THEIA_WORKSPACE_ROOT
-      
+
+#      # For PowerShell AWS Tools installation       
+# Install-Module -Name AWS.Tools.Installer
