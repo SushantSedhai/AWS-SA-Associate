@@ -1,0 +1,19 @@
+{
+  "Statement": [
+     {
+        "Effect": "Allow",
+        "Principal": {
+           "AWS": "arn:aws:iam::992382717164:user/Sushant12k"
+        },
+        "Action": [
+          "s3:ListBucket",
+          "s3:GetObject",
+          "s3:PutObject"
+        ],
+        "Resource": [
+          "arn:aws:s3:::bucket-policy-example-ab-sushant",
+          "arn:aws:s3:::bucket-policy-example-ab-sushant/*"
+        ]
+     }
+  ]
+}
