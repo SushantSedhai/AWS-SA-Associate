@@ -22,8 +22,8 @@
           "terminal.integrated.env.linux": {
         	"AWS_CLI_AUTO_PROMPT": "on-partial",
           "THEIA_WORKSPACE_ROOT": "/workspaces/AWS-SA-Associate",
-          "AWS_ACCESS_KEY_ID": "AKIAQCNIWUUSH7LECPNF",
-          "AWS_SECRET_ACCESS_KEY": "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",
+          "AWS_ACCESS_KEY_ID": "myaccesskeyid",
+          "AWS_SECRET_ACCESS_KEY": "mysecretaccesskey",
           "AWS_DEFAULT_REGION": "ap-south-1"
           }
       }
